@@ -1,1 +1,1 @@
-Esta es otra página
+Otra página
